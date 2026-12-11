@@ -1,0 +1,65 @@
+{
+  "conta": "17841428243900446",
+  "posts": [
+    {
+      "id": "post2",
+      "quando": "2026-12-16T19:00:00-03:00",
+      "tipo": "REELS",
+      "arquivos": [
+        "midia/2026-12-16-post2/reels.mp4"
+      ],
+      "capa": "midia/2026-12-16-post2/capa.jpg",
+      "origem": "4-Entregas/Video-Curto/2026-12-08-cortes-youtube-tiktok.md (Corte 3)",
+      "legenda": "Não sabe o que vender na Amazon? Comece pelo nicho.\nEscolha a categoria, marque só genéricos e veja a lista com preço, vendas por mês e nota.\nNa tela: 64 produtos encontrados em segundos.\nTeste 3 dias grátis. Link no perfil.\n#amazonbrasil #vendernaamazon #produtosgenericos #ecommerce"
+    },
+    {
+      "id": "post3",
+      "quando": "2026-12-18T19:00:00-03:00",
+      "tipo": "IMAGE",
+      "arquivos": [
+        "midia/2026-12-18-post3/imagem.jpg"
+      ],
+      "origem": "4-Entregas/Imagem/2026-12-04-generico-vira-briga-de-preco.md",
+      "legenda": "Quando um produto genérico dá certo, ele não fica sozinho por muito tempo.\n\nO ciclo costuma ser este:\n1. Alguém chega com o produto e vende bem.\n2. Outros vendedores veem e copiam, porque genérico é fácil de achar na importadora.\n3. Com muita gente oferecendo o mesmo item, o preço começa a cair.\n4. A margem some, e quem chegou por último entra direto na briga.\n\nA saída é chegar antes. Um sinal ajuda: produto com muita procura e poucas avaliações costuma ser produto novo, que ainda não lotou de concorrente. Poucas avaliações fala de quantidade (pouca gente vendeu e avaliou até agora). Nota baixa é outra coisa: fala de qualidade.\n\nSiga @profitanalyzers: toda semana uma conta de produto da Amazon Brasil, na tela.\n\n#amazonbrasil #vendernaamazon #produtosgenericos #importacao"
+    },
+    {
+      "id": "post4",
+      "quando": "2026-12-21T19:00:00-03:00",
+      "tipo": "CAROUSEL",
+      "arquivos": [
+        "midia/2026-12-21-post4/card-01.jpg",
+        "midia/2026-12-21-post4/card-02.jpg",
+        "midia/2026-12-21-post4/card-03.jpg",
+        "midia/2026-12-21-post4/card-04.jpg",
+        "midia/2026-12-21-post4/card-05.jpg",
+        "midia/2026-12-21-post4/card-06.jpg",
+        "midia/2026-12-21-post4/card-07.jpg",
+        "midia/2026-12-21-post4/card-08.jpg",
+        "midia/2026-12-21-post4/card-09.jpg"
+      ],
+      "origem": "4-Entregas/Carrossel/2026-12-04-custos-que-comem-a-margem-no-fba.md",
+      "legenda": "Seis custos saem do seu bolso antes de o produto vender a primeira unidade no FBA.\n\nCusto do produto, tarifa da Amazon, frete até o centro, imposto, prep center e nota fiscal. Esqueceu um, a margem que você calculou não existe.\n\nA tarifa muda de produto para produto. Por isso ela entra aqui pela calculadora, produto por produto.\n\nUse a lista como checklist: antes de fechar o pedido com a importadora, os 6 estão na conta?\n\nSalve para olhar antes de comprar o próximo lote.\n\n#amazonbrasil #amazonfba #vendernaamazon #margemdelucro"
+    },
+    {
+      "id": "post5",
+      "quando": "2026-12-23T19:00:00-03:00",
+      "tipo": "REELS",
+      "arquivos": [
+        "midia/2026-12-23-post5/reels.mp4"
+      ],
+      "capa": "midia/2026-12-23-post5/capa.jpg",
+      "origem": "4-Entregas/Video-Curto/2026-12-08-cortes-youtube-tiktok.md (Corte 1)",
+      "legenda": "A taxa da Amazon mudou 2 pontos e o ROI caiu de 31,5% para 26%.\nPor isso a conta vem antes de comprar o lote, e não depois.\nNa tela: custo, taxa, imposto, frete e prep center, tudo somado.\nTeste 3 dias grátis. Link no perfil.\n#amazonbrasil #vendernaamazon #fba #ecommerce"
+    },
+    {
+      "id": "post6",
+      "quando": "2026-12-28T19:00:00-03:00",
+      "tipo": "IMAGE",
+      "arquivos": [
+        "midia/2026-12-28-post6/imagem.jpg"
+      ],
+      "origem": "4-Entregas/Imagem/2026-12-04-o-que-e-o-profit-analyzers.md",
+      "legenda": "Três perguntas antes de comprar um lote: qual produto, quanto sobra e de quem comprar.\n\nO Profit Analyzers responde as três no mesmo lugar, feito para a Amazon Brasil, em reais:\n· Produtos Vencedores: ranking, filtros de vendas, preço e avaliações, e o filtro Apenas Genéricos.\n· Calculadora: ROI e margem com tarifa da Amazon, frete, imposto, prep center e nota fiscal.\n· Concorrentes lado a lado: histórico de BSR, preço e avaliações.\n· Lista com mais de 30 fornecedores (importadoras) de produtos genéricos, na planilha que vai junto.\n\nVocê tem 7 dias de garantia, com reembolso integral.\n\nQuer ver se o Profit Analyzers serve para o seu jeito de vender? Chama no WhatsApp: link na bio.\n\n#amazonbrasil #vendernaamazon #amazonfba #produtosgenericos"
+    }
+  ]
+}

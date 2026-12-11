@@ -1,0 +1,39 @@
+name: Publicar no Instagram
+
+on:
+  schedule:
+    # 19:00 em Brasilia = 22:00 UTC. Roda das 21:50 as 23:50 UTC, a cada 10 min,
+    # so nos dias de post (16, 18, 21, 23 e 28 de dezembro).
+    - cron: "50 21 16,18,21,23,28 12 *"
+    - cron: "*/10 22,23 16,18,21,23,28 12 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-instagram
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publicar o que chegou na hora
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python3 publicar.py
+
+      - name: Guardar publicados.json
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain publicados.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add publicados.json
+            git commit -m "Registra post publicado"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
