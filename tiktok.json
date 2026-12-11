@@ -1,0 +1,27 @@
+{
+  "_leia": "Agenda PROPOSTA, ainda sem ok do dono. agendar_liberado fica false ate o dono aprovar as datas. Corte 3 fora: o dono pode ja ter postado.",
+  "agendar_liberado": false,
+  "posts": [
+    {
+      "id": "corte1",
+      "quando": "2026-12-15T19:00:00-03:00",
+      "arquivo": "midia/tiktok/corte1.mp4",
+      "ia": true,
+      "legenda": "A taxa da Amazon mudou 2 pontos e o ROI caiu de 31,5% para 26%.\nPor isso a conta vem antes de comprar o lote, e não depois.\nNa tela: custo, taxa, imposto, frete e prep center, tudo somado.\nTeste 3 dias grátis. Link no perfil.\n#amazonbrasil #vendernaamazon #fba #ecommerce"
+    },
+    {
+      "id": "corte2",
+      "quando": "2026-12-17T19:00:00-03:00",
+      "arquivo": "midia/tiktok/corte2.mp4",
+      "ia": true,
+      "legenda": "O produto que mais vende nem sempre é o que mais retorna.\nNa tela: um vende 2.000 por mês com ROI de 26%. O outro vende 50 com ROI de 115%.\nA diferença aparece quando você faz a conta com as taxas da Amazon.\nTeste 3 dias grátis. Link no perfil.\n#amazonbrasil #vendernaamazon #ecommerce #fba"
+    },
+    {
+      "id": "corte4",
+      "quando": "2026-12-19T19:00:00-03:00",
+      "arquivo": "midia/tiktok/corte4.mp4",
+      "ia": true,
+      "legenda": "O concorrente cobra menos e vende menos.\nPreço, posição no ranking, nota e compras do mês, um do lado do outro.\nSem planilha e sem abrir aba por aba.\nTeste 3 dias grátis. Link no perfil.\n#amazonbrasil #vendernaamazon #fba #ecommerce"
+    }
+  ]
+}
