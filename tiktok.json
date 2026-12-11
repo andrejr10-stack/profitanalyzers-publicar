@@ -1,6 +1,6 @@
 {
-  "_leia": "Agenda PROPOSTA, ainda sem ok do dono. agendar_liberado fica false ate o dono aprovar as datas. Corte 3 fora: o dono pode ja ter postado.",
-  "agendar_liberado": false,
+  "_leia": "Datas aprovadas pelo dono em 2026-12-11 (\"Aprovo as 3 datas\"). Corte 3 fora: o dono já postou no TikTok.",
+  "agendar_liberado": true,
   "posts": [
     {
       "id": "corte1",
