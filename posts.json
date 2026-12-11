@@ -2,6 +2,24 @@
   "conta": "17841428243900446",
   "posts": [
     {
+      "id": "post1",
+      "quando": "2026-12-14T19:00:00-03:00",
+      "tipo": "CAROUSEL",
+      "arquivos": [
+        "midia/2026-12-14-post1/card-01.jpg",
+        "midia/2026-12-14-post1/card-02.jpg",
+        "midia/2026-12-14-post1/card-03.jpg",
+        "midia/2026-12-14-post1/card-04.jpg",
+        "midia/2026-12-14-post1/card-05.jpg",
+        "midia/2026-12-14-post1/card-06.jpg",
+        "midia/2026-12-14-post1/card-07.jpg",
+        "midia/2026-12-14-post1/card-08.jpg",
+        "midia/2026-12-14-post1/card-09.jpg"
+      ],
+      "origem": "4-Entregas/Carrossel/2026-12-04-vender-muito-nao-e-dar-lucro.md",
+      "legenda": "Produto que vende todo dia pode deixar quase nada no seu bolso.\n\nO ranking mostra quanto um produto vende. A margem mostra quanto fica com você depois de tudo: tarifa da Amazon, frete até o centro, imposto, prep center e nota fiscal.\n\nNo exemplo do carrossel (simulação), o produto vende 2.000 por mês. Quando a conta fecha, sobram R$ 1,56 por unidade.\n\nFaça essa conta antes de comprar o lote, não depois que ele chega.\n\nSalve para olhar antes de comprar o próximo lote.\n\n#amazonbrasil #vendernaamazon #amazonfba #produtosgenericos"
+    },
+    {
       "id": "post2",
       "quando": "2026-12-16T19:00:00-03:00",
       "tipo": "REELS",

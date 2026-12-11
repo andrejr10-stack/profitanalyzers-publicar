@@ -4,8 +4,8 @@ on:
   schedule:
     # 19:00 em Brasilia = 22:00 UTC. Roda das 21:50 as 23:50 UTC, a cada 10 min,
     # so nos dias de post (16, 18, 21, 23 e 28 de dezembro).
-    - cron: "50 21 16,18,21,23,28 12 *"
-    - cron: "*/10 22,23 16,18,21,23,28 12 *"
+    - cron: "50 21 14,16,18,21,23,28 12 *"
+    - cron: "*/10 22,23 14,16,18,21,23,28 12 *"
   workflow_dispatch:
 
 permissions:
