@@ -20,17 +20,6 @@
       "legenda": "Produto que vende todo dia pode deixar quase nada no seu bolso.\n\nO ranking mostra quanto um produto vende. A margem mostra quanto fica com você depois de tudo: tarifa da Amazon, frete até o centro, imposto, prep center e nota fiscal.\n\nNo exemplo do carrossel (simulação), o produto vende 2.000 por mês. Quando a conta fecha, sobram R$ 1,56 por unidade.\n\nFaça essa conta antes de comprar o lote, não depois que ele chega.\n\nSalve para olhar antes de comprar o próximo lote.\n\n#amazonbrasil #vendernaamazon #amazonfba #produtosgenericos"
     },
     {
-      "id": "post2",
-      "quando": "2026-12-16T19:00:00-03:00",
-      "tipo": "REELS",
-      "arquivos": [
-        "midia/2026-12-16-post2/reels.mp4"
-      ],
-      "capa": "midia/2026-12-16-post2/capa.jpg",
-      "origem": "4-Entregas/Video-Curto/2026-12-08-cortes-youtube-tiktok.md (Corte 3)",
-      "legenda": "Não sabe o que vender na Amazon? Comece pelo nicho.\nEscolha a categoria, marque só genéricos e veja a lista com preço, vendas por mês e nota.\nNa tela: 64 produtos encontrados em segundos.\nTeste 3 dias grátis. Link no perfil.\n#amazonbrasil #vendernaamazon #produtosgenericos #ecommerce"
-    },
-    {
       "id": "post3",
       "quando": "2026-12-18T19:00:00-03:00",
       "tipo": "IMAGE",
@@ -78,6 +67,20 @@
       ],
       "origem": "4-Entregas/Imagem/2026-12-04-o-que-e-o-profit-analyzers.md",
       "legenda": "Três perguntas antes de comprar um lote: qual produto, quanto sobra e de quem comprar.\n\nO Profit Analyzers responde as três no mesmo lugar, feito para a Amazon Brasil, em reais:\n· Produtos Vencedores: ranking, filtros de vendas, preço e avaliações, e o filtro Apenas Genéricos.\n· Calculadora: ROI e margem com tarifa da Amazon, frete, imposto, prep center e nota fiscal.\n· Concorrentes lado a lado: histórico de BSR, preço e avaliações.\n· Lista com mais de 30 fornecedores (importadoras) de produtos genéricos, na planilha que vai junto.\n\nVocê tem 7 dias de garantia, com reembolso integral.\n\nQuer ver se o Profit Analyzers serve para o seu jeito de vender? Teste 3 dias grátis: link na bio.\n\n#amazonbrasil #vendernaamazon #amazonfba #produtosgenericos"
+    }
+  ],
+  "segurados": [
+    {
+      "id": "post2",
+      "quando": "2026-12-16T19:00:00-03:00",
+      "tipo": "REELS",
+      "arquivos": [
+        "midia/2026-12-16-post2/reels.mp4"
+      ],
+      "capa": "midia/2026-12-16-post2/capa.jpg",
+      "origem": "4-Entregas/Video-Curto/2026-12-08-cortes-youtube-tiktok.md (Corte 3)",
+      "legenda": "Não sabe o que vender na Amazon? Comece pelo nicho.\nEscolha a categoria, marque só genéricos e veja a lista com preço, vendas por mês e nota.\nNa tela: 64 produtos encontrados em segundos.\nTeste 3 dias grátis. Link no perfil.\n#amazonbrasil #vendernaamazon #produtosgenericos #ecommerce",
+      "segurado": "2026-12-16: enquadramento cortando a tela (ok do dono para segurar). Volta para 'posts' com data nova quando o video corrigido for aprovado."
     }
   ]
 }
