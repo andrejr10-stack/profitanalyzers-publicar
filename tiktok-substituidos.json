@@ -18,6 +18,18 @@
       "quando": "2026-12-19T19:00:00-03:00",
       "status": "scheduled",
       "criado": "2026-12-11T19:10:07+00:00"
+    },
+    "corte2-2026-12-16": {
+      "buffer_id": "6b22cccd2c4d4e4a72e3cc5d",
+      "quando": "2026-12-17T19:00:00-03:00",
+      "status": "apagado no Buffer em 2026-12-16 (enquadramento cortando a tela; ok do dono para segurar)",
+      "criado": "2026-12-16T17:39:20+00:00"
+    },
+    "corte4-2026-12-16": {
+      "buffer_id": "6b22cccf1ef302c1842f0a13",
+      "quando": "2026-12-19T19:00:00-03:00",
+      "status": "apagado no Buffer em 2026-12-16 (enquadramento cortando a tela; ok do dono para segurar)",
+      "criado": "2026-12-16T17:39:20+00:00"
     }
   }
 }
