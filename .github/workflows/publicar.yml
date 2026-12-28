@@ -2,10 +2,13 @@ name: Publicar no Instagram
 
 on:
   schedule:
-    # 19:00 em Brasilia = 22:00 UTC. Roda das 21:50 as 23:50 UTC, a cada 10 min,
-    # so nos dias de post (16, 18, 21, 23 e 28 de dezembro).
-    - cron: "50 21 14,16,18,21,23,28 12 *"
-    - cron: "*/10 22,23 14,16,18,21,23,28 12 *"
+    # Todo dia. Quem decide o que sai e o "quando" de cada post em posts.json:
+    # rodar sem nada na hora nao publica nada.
+    # Manha (stories das 9h): 08:00 as 09:50 em Brasilia = 11:00 as 12:50 UTC.
+    - cron: "*/10 11,12 * * *"
+    # Noite (feed e stories das 19h): confere a midia as 18:50 e roda das 19:00 as 20:50 em Brasilia.
+    - cron: "50 21 * * *"
+    - cron: "*/10 22,23 * * *"
   workflow_dispatch:
 
 permissions:

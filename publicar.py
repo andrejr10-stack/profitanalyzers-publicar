@@ -14,6 +14,10 @@ Regras:
 - --testar-conteiner ID: cria o(s) conteiner(es) do post e espera FINISHED,
   SEM publicar (o conteiner nao publicado expira sozinho em 24 h).
 
+Tipos: IMAGE, CAROUSEL, REELS e STORY. Story nao tem legenda:
+  {"id": "story-2027-01-05-manha", "quando": "2027-01-05T09:00:00-03:00",
+   "tipo": "STORY", "arquivos": ["midia/stories/2027-01-05-manha.png"]}
+
 Uso:
   python3 publicar.py                 # rodada normal (o que o workflow chama)
   python3 publicar.py --simular       # mostra o que faria agora
@@ -144,8 +148,18 @@ def esperar_pronto(cid, token, limite_s):
 
 def criar_conteiner(conta, post, token):
     """Cria o conteiner do post e devolve o id dele, ja FINISHED."""
-    tipo, legenda = post["tipo"], post["legenda"]
-    if tipo == "IMAGE":
+    tipo, legenda = post["tipo"], post.get("legenda", "")
+    if tipo == "STORY":
+        # story nao tem legenda, enquete nem figurinha pela API: o texto vai na arte
+        arquivo = post["arquivos"][0]
+        if arquivo.lower().endswith((".mp4", ".mov")):
+            dados, limite = {"media_type": "STORIES", "video_url": url_publica(arquivo)}, 900
+        else:
+            dados, limite = {"media_type": "STORIES", "image_url": url_publica(arquivo)}, 300
+        r = api("POST", f"{conta}/media", token, dados)
+        cid = r["id"]
+        esperar_pronto(cid, token, limite)
+    elif tipo == "IMAGE":
         r = api("POST", f"{conta}/media", token, {"image_url": url_publica(post["arquivos"][0]), "caption": legenda})
         cid = r["id"]
         esperar_pronto(cid, token, 300)
@@ -238,11 +252,12 @@ def main():
         log(f"{pid}: chegou a hora ({post['quando']}), tipo {post['tipo']}")
         if a.simular:
             ok = conferir_midia(post)
-            log(f"{pid}: [simulacao] publicaria agora ({len(post['arquivos'])} arquivo(s), legenda de {len(post['legenda'])} caracteres). Midia {'ok' if ok else 'COM FALHA'}")
+            log(f"{pid}: [simulacao] publicaria agora ({len(post['arquivos'])} arquivo(s), legenda de {len(post.get('legenda', ''))} caracteres). Midia {'ok' if ok else 'COM FALHA'}")
             falhas += 0 if ok else 1
             continue
         try:
-            achado = ja_esta_na_conta(conta, token, post["legenda"])
+            # story nao tem legenda nem aparece em /media: a protecao contra repetir e so o publicados.json
+            achado = None if post["tipo"] == "STORY" else ja_esta_na_conta(conta, token, post["legenda"])
             if achado:
                 log(f"{pid}: a legenda ja esta na conta (midia {achado['id']}); registro sem publicar de novo")
                 publicados[pid] = {"media_id": achado["id"], "publicado_em": achado.get("timestamp"), "obs": "achado na conta"}
