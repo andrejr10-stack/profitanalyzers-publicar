@@ -1,5 +1,5 @@
 {
-  "_leia": "Fila do TikTok + YouTube Shorts (buffer_agendar.py). agendar_liberado so vira true depois do ok do dono no lote da semana. Semana 1 (04 a 10/01/2027) aprovada pelo dono em 29/12 (P-0015/T-08): legenda = TikTok do lote, titulo = titulo da peca. Midia no mesmo caminho do posts.json.",
+  "_leia": "Fila do TikTok + YouTube Shorts (buffer_agendar.py). agendar_liberado so vira true depois do ok do dono no lote da semana. Semana 1 (04 a 10/01/2027) aprovada pelo dono em 29/12 (P-0015/T-08): legenda = TikTok do lote, titulo = titulo da peca. Midia no mesmo caminho do posts.json. Desde 30/12: YouTube Shorts saiu do Buffer (plano gratis nao publica sozinho no YouTube); Shorts sao programados no YouTube Studio.",
   "agendar_liberado": false,
   "posts": [
     {
@@ -7,8 +7,7 @@
       "quando": "2027-01-04T19:00:00-03:00",
       "arquivo": "midia/2027-01-04-n1/video.mp4",
       "redes": [
-        "tiktok",
-        "youtube"
+        "tiktok"
       ],
       "ia": true,
       "titulo": "Vendia 3.000 balanças por mês. E perdia R$ 2,26 em cada uma.",
@@ -19,8 +18,7 @@
       "quando": "2027-01-05T19:00:00-03:00",
       "arquivo": "midia/2027-01-05-n11/video.mp4",
       "redes": [
-        "tiktok",
-        "youtube"
+        "tiktok"
       ],
       "ia": true,
       "titulo": "Seu produto caiu no ranking e você nem viu?",
@@ -31,8 +29,7 @@
       "quando": "2027-01-06T19:00:00-03:00",
       "arquivo": "midia/2027-01-06-n2/video.mp4",
       "redes": [
-        "tiktok",
-        "youtube"
+        "tiktok"
       ],
       "ia": true,
       "titulo": "3 custos que comem a sua margem na Amazon. O 3º custa só R$ 0,80.",
@@ -43,8 +40,7 @@
       "quando": "2027-01-08T19:00:00-03:00",
       "arquivo": "midia/2027-01-08-n3/video.mp4",
       "redes": [
-        "tiktok",
-        "youtube"
+        "tiktok"
       ],
       "ia": true,
       "titulo": "Você venderia esta balança de R$ 15,90?",
@@ -55,8 +51,7 @@
       "quando": "2027-01-09T19:00:00-03:00",
       "arquivo": "midia/2027-01-09-n12/video.mp4",
       "redes": [
-        "tiktok",
-        "youtube"
+        "tiktok"
       ],
       "ia": true,
       "titulo": "Fez a conta semana passada. Lembra a margem?",
