@@ -1,0 +1,80 @@
+{
+  "_leia": "Fila do TikTok + YouTube Shorts (buffer_agendar.py). agendar_liberado so vira true depois do ok do dono no lote da semana. Semana 1 (04 a 10/01/2027) aprovada pelo dono em 29/12 (P-0015/T-08): legenda = TikTok do lote, titulo = titulo da peca. Midia no mesmo caminho do posts.json.",
+  "agendar_liberado": false,
+  "posts": [
+    {
+      "id": "n1",
+      "quando": "2027-01-04T19:00:00-03:00",
+      "arquivo": "midia/2027-01-04-n1/video.mp4",
+      "redes": [
+        "tiktok",
+        "youtube"
+      ],
+      "ia": true,
+      "titulo": "Vendia 3.000 balanças por mês. E perdia R$ 2,26 em cada uma.",
+      "legenda": "Vendia 3.000 balanças por mês e perdia R$ 2,26 em cada uma. Tarifa da Amazon, frete, imposto e prep center: a conta que ele não fez antes do lote. História de exemplo, simulação na calculadora do Profit Analyzers, não é resultado de cliente. Segue para ver a conta do próximo produto. Voz gerada por IA.\n#vendernaamazon #amazonbrasil #fba"
+    },
+    {
+      "id": "n11",
+      "quando": "2027-01-05T19:00:00-03:00",
+      "arquivo": "midia/2027-01-05-n11/video.mp4",
+      "redes": [
+        "tiktok",
+        "youtube"
+      ],
+      "ia": true,
+      "titulo": "Seu produto caiu no ranking e você nem viu?",
+      "legenda": "Inventário do Profit Analyzers: cola o link ou o ASIN e acompanha o ranking do produto todo dia, com preço, nota, compras do mês e um concorrente do lado. Produto de exemplo, não é resultado de cliente. Segue para ver mais. Narração com voz gerada por IA.\n#vendernaamazon #amazonbrasil #fba"
+    },
+    {
+      "id": "n2",
+      "quando": "2027-01-06T19:00:00-03:00",
+      "arquivo": "midia/2027-01-06-n2/video.mp4",
+      "redes": [
+        "tiktok",
+        "youtube"
+      ],
+      "ia": true,
+      "titulo": "3 custos que comem a sua margem na Amazon. O 3º custa só R$ 0,80.",
+      "legenda": "3 custos que comem a margem na Amazon: tarifa e frete, imposto e prep center. Numa balança de R$ 15,90, a margem foi de -5,16% para -14,21% (simulação na calculadora do Profit Analyzers, não é resultado de cliente). Salva para conferir antes do próximo lote. Voz gerada por IA.\n#vendernaamazon #fba #amazonbrasil"
+    },
+    {
+      "id": "n3",
+      "quando": "2027-01-08T19:00:00-03:00",
+      "arquivo": "midia/2027-01-08-n3/video.mp4",
+      "redes": [
+        "tiktok",
+        "youtube"
+      ],
+      "ia": true,
+      "titulo": "Você venderia esta balança de R$ 15,90?",
+      "legenda": "Você venderia esta balança de R$ 15,90? Imposto de 5% e prep de R$ 0,80 nas duas contas. Com custo de R$ 9, perde R$ 2,26 por unidade. Com custo de R$ 5, sobra R$ 1,74. Mesmo produto, mesmo preço (simulação na calculadora do Profit Analyzers, não é resultado de cliente). Segue para ver a conta do próximo. Voz gerada por IA.\n#vendernaamazon #amazonbrasil #fba"
+    },
+    {
+      "id": "n12",
+      "quando": "2027-01-09T19:00:00-03:00",
+      "arquivo": "midia/2027-01-09-n12/video.mp4",
+      "redes": [
+        "tiktok",
+        "youtube"
+      ],
+      "ia": true,
+      "titulo": "Fez a conta semana passada. Lembra a margem?",
+      "legenda": "Fez a conta e esqueceu a margem? Na calculadora do Profit Analyzers você salva a conta e acha no histórico, com ROI, margem e lucro por unidade. A soma do topo é estimativa de uma simulação, não é resultado de cliente. Segue para ver a próxima. Narração com voz gerada por IA.\n#vendernaamazon #amazonbrasil #fba"
+    }
+  ],
+  "reserva": [
+    {
+      "id": "teste-rascunho",
+      "_leia": "So para testar rascunho (--rascunho teste-rascunho --rede youtube). Usa um video que ja esta na Pages. Nunca vai para posts.",
+      "arquivo": "midia/2026-12-23-post5/reels.mp4",
+      "redes": [
+        "tiktok",
+        "youtube"
+      ],
+      "ia": true,
+      "titulo": "TESTE rascunho - nao publicar",
+      "legenda": "TESTE de rascunho do script. Nao publicar."
+    }
+  ]
+}

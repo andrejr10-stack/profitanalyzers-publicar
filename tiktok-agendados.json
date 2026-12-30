@@ -16,5 +16,11 @@
     "quando": "2026-12-19T19:00:00-03:00",
     "status": "scheduled",
     "criado": "2026-12-16T22:42:54+00:00"
+  },
+  "corte1-corrigido": {
+    "buffer_id": "6b2ba570b205fc5c2e391671",
+    "quando": "2026-12-26T19:00:00-03:00",
+    "status": "scheduled",
+    "criado": "2026-12-23T10:41:48+00:00"
   }
 }
